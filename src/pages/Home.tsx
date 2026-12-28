@@ -1,10 +1,19 @@
+import Hero from "../components/sections/Hero";
+import Introduction from "../components/sections/Introduction";
+import FeaturedMenu from "../components/sections/FeaturedMenu";
+import OurStory from "../components/sections/OurStory";
+import Experience from "../components/sections/Experience";
+import ReservationCTA from "../components/sections/ReservationCTA";
+
 export default function Home() {
   return (
-    <section className="py-32 text-center">
-      <h1 className="text-6xl">Bloom & Brew</h1>
-      <p className="mt-4 text-muted">
-        Good coffee. Good food. Better mornings.
-      </p>
-    </section>
+    <>
+      <Hero />
+      <Introduction />
+      <FeaturedMenu />
+      <OurStory />
+      <Experience />
+      <ReservationCTA />
+    </>
   );
 }
