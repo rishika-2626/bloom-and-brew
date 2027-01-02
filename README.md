@@ -1,75 +1,143 @@
-# React + TypeScript + Vite
+# Bloom & Brew ☕
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Good coffee. Good food. Better mornings.**
 
-Currently, two official plugins are available:
+A modern, responsive café website designed for a fictional specialty coffee and all-day brunch brand. Bloom & Brew combines minimal aesthetics, warm colours and intuitive navigation to create an inviting digital experience.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Live Demo
 
-## React Compiler
+[Explore Bloom & Brew](https://bloom-and-brew-one.vercel.app/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Screenshots
 
-## Expanding the ESLint configuration
+### Homepage
+![Homepage](docs/screenshots/homepage.webp)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Menu
+![Menu](docs/screenshots/menu.webp)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### About
+![About](docs/screenshots/about.webp)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Features
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- Responsive, mobile-first design
+- Custom café branding and visual identity
+- Interactive menu with category-based filtering
+- About page with brand storytelling
+- Filterable photo gallery with fullscreen lightbox
+- Reservation enquiry form with input validation
+- Smooth animations and transitions
+- Accessible navigation and reduced-motion support
+- Custom 404 page
+- Page-specific metadata
 
+## Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React | User interface |
+| TypeScript | Type safety |
+| Vite | Development and build tooling |
+| Tailwind CSS | Responsive styling |
+| Motion | Animations |
+| React Router | Client-side routing |
+| Lucide React | Icons |
+| Vercel | Deployment |
+
+## Design Philosophy
+
+Bloom & Brew embraces a warm, minimal aesthetic inspired by contemporary specialty cafés.
+
+- **Typography:** Playfair Display and DM Sans
+- **Colour palette:** Ivory, sand, sage, caramel and charcoal
+- **Visual approach:** Natural photography, generous whitespace and subtle motion
+
+## Performance
+
+The website incorporates several performance optimisations:
+
+- WebP image compression
+- Image assets reduced from approximately 14 MB to 1.6 MB
+- Route-based code splitting
+- Self-hosted fonts
+- Lazy loading for non-critical images
+
+### Lighthouse Results
+
+Local production build, mobile audit:
+
+| Metric | Score |
+|---|---:|
+| Performance | 84/100 |
+| Accessibility | 95/100 |
+| Best Practices | 100/100 |
+| SEO | 58/100 |
+
+Search engine indexing is intentionally disabled because this website represents a fictional business.
+
+## Getting Started
+
+Clone the repository and navigate to the project directory.
+
+Install dependencies:
+
+```bash
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Start the development server:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm run dev
 ```
+
+Create a production build:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+## Project Structure
+
+```text
+bloom-and-brew/
+├── public/
+│   └── images/
+├── src/
+│   ├── components/
+│   │   ├── layout/
+│   │   ├── sections/
+│   │   └── ui/
+│   ├── data/
+│   ├── hooks/
+│   ├── pages/
+│   ├── types/
+│   ├── utils/
+│   ├── App.tsx
+│   └── index.css
+├── vercel.json
+└── README.md
+```
+
+## Customisation
+
+The website is designed with reusable components and centralised content, making it adaptable to cafés, restaurants, bakeries and other hospitality businesses.
+
+Brand information, menu items, gallery photographs, opening hours and contact details can be customised for individual businesses.
+
+## Disclaimer
+
+Bloom & Brew is an independent portfolio project representing a fictional café. Menu prices, business information and reservation functionality are for demonstration purposes only.
+
+The reservation form does not transmit information or create actual bookings.
+
+---
+
+Designed and developed by **Rishika Thatipamula**.
