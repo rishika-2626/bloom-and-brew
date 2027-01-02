@@ -16,7 +16,7 @@ export const aboutContent = {
 
       "That idea became Bloom & Brew — a little escape from the everyday.",
     ],
-    image: "/images/home/story.jpg",
+    image: "/images/home/story.webp",
     alt: "Espresso machine in a warmly lit cafe",
   },
 

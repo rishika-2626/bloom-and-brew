@@ -5,16 +5,51 @@ export default function ScrollToTop() {
   const { pathname, hash } = useLocation();
 
   useEffect(() => {
-    if (hash) {
-      const element = document.getElementById(hash.slice(1));
+    if (!hash) {
+      window.scrollTo({
+        top: 0,
+        behavior: "instant",
+      });
 
-      if (element) {
-        element.scrollIntoView({ block: "start" });
-        return;
-      }
+      return;
     }
 
-    window.scrollTo({ top: 0, behavior: "instant" });
+    function scrollToTarget() {
+      const element = document.getElementById(
+        hash.slice(1)
+      );
+
+      if (!element) return false;
+
+      element.scrollIntoView({
+        behavior: "instant",
+        block: "start",
+      });
+
+      return true;
+    }
+
+    if (scrollToTarget()) return;
+
+    const observer = new MutationObserver(() => {
+      if (scrollToTarget()) {
+        observer.disconnect();
+      }
+    });
+
+    observer.observe(document.body, {
+      childList: true,
+      subtree: true,
+    });
+
+    const timeout = window.setTimeout(() => {
+      observer.disconnect();
+    }, 5000);
+
+    return () => {
+      observer.disconnect();
+      window.clearTimeout(timeout);
+    };
   }, [pathname, hash]);
 
   return null;

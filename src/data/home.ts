@@ -22,7 +22,7 @@ export const homeContent = {
       description:
         "Carefully selected beans, thoughtfully brewed.",
       price: 160,
-      image: "/images/home/coffee.jpg",
+      image: "/images/home/coffee.webp",
       alt: "Barista pouring latte art into a ceramic cup",
     },
     {
@@ -31,7 +31,7 @@ export const homeContent = {
       description:
         "Fresh ingredients and comforting favourites.",
       price: 280,
-      image: "/images/home/brunch.jpg",
+      image: "/images/home/brunch.webp",
       alt: "Freshly prepared brunch served with coffee",
     },
     {
@@ -40,7 +40,7 @@ export const homeContent = {
       description:
         "Buttery pastries and little everyday indulgences.",
       price: 150,
-      image: "/images/home/pastry.jpg",
+      image: "/images/home/pastry.webp",
       alt: "Fresh pastries dusted with powdered sugar",
     },
   ],
@@ -50,7 +50,7 @@ export const homeContent = {
     title: "More than a cup of coffee.",
     description:
       "Bloom & Brew was imagined as a place to pause. From the first grind of coffee beans to the last bite of brunch, every detail is inspired by the joy of slowing down.",
-    image: "/images/home/story.jpg",
+    image: "/images/home/story.webp",
   },
 
   experience: {
@@ -58,6 +58,6 @@ export const homeContent = {
     title: "A little corner of calm.",
     description:
       "Sunlit corners, leafy greens, warm textures and the comforting aroma of freshly brewed coffee. Whether you're catching up with friends or enjoying a moment to yourself, there's a place for you here.",
-    image: "/images/home/experience.jpg",
+    image: "/images/home/experience.webp",
   },
 };

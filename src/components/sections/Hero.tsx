@@ -14,6 +14,7 @@ export default function Hero() {
         src={hero.image}
         alt=""
         fetchPriority="high"
+        loading="eager"
         className="absolute inset-0 h-full w-full object-cover object-center"
       />
 
